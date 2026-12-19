@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1001,
+    "tender_number": "Q01",
+    "title": "Капитальный ремонт кровли здания школы",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1002,
+    "tender_number": "Q02",
+    "title": "Ремонт лифтов в многоквартирных домах",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1003,
+    "tender_number": "Q03",
+    "title": "Замена оконных блоков из ПВХ",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1004,
+    "tender_number": "Q04",
+    "title": "Монтаж системы видеонаблюдения в здании школы",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1005,
+    "tender_number": "Q05",
+    "title": "Заправка картриджей лазерных принтеров",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1006,
+    "tender_number": "Q06",
+    "title": "Ежедневная уборка помещений больницы",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1007,
+    "tender_number": "Q07",
+    "title": "Обслуживание магнитно-резонансного томографа",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1008,
+    "tender_number": "Q08",
+    "title": "Организация горячего питания в школах",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1009,
+    "tender_number": "Q09",
+    "title": "Перевозка школьников автобусами",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1010,
+    "tender_number": "Q10",
+    "title": "Монтаж системы отопления в здании",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1011,
+    "tender_number": "Q11",
+    "title": "Установка бордюрного камня при благоустройстве улиц",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1012,
+    "tender_number": "Q12",
+    "title": "Внедрение СЭД для нужд учреждения",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1013,
+    "tender_number": "Q13",
+    "title": "Сервис аппаратов искусственной вентиляции лёгких",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1014,
+    "tender_number": "Q14",
+    "title": "Скашивание травы на территории городских газонов",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1015,
+    "tender_number": "Q15",
+    "title": "Услуги прачечной по обработке белья стационара",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1016,
+    "tender_number": "Q16",
+    "title": "Ремонт асфальтового покрытия автомобильной дороги",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1017,
+    "tender_number": "Q17",
+    "title": "Техническое обслуживание автоматической пожарной сигнализации",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1018,
+    "tender_number": "Q18",
+    "title": "Вывоз медицинских отходов класса Б",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1019,
+    "tender_number": "Q19",
+    "title": "Механизированная очистка дорог от снега",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1020,
+    "tender_number": "Q20",
+    "title": "Техническая поддержка серверного оборудования",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1021,
+    "tender_number": "Q21",
+    "title": "Ремонт кровли здания школы",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1022,
+    "tender_number": "Q22",
+    "title": "Ремонт лифтов в больнице",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1023,
+    "tender_number": "Q23",
+    "title": "Ремонт кровли школы",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1024,
+    "tender_number": "Q24",
+    "title": "Монтаж системы видеонаблюдения",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1025,
+    "tender_number": "Q25",
+    "title": "Ремонт лифтового оборудования",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1026,
+    "tender_number": "Q26",
+    "title": "Ремонт стоматологических установок",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1027,
+    "tender_number": "Q27",
+    "title": "Монтаж СКС",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1028,
+    "tender_number": "Q28",
+    "title": "Выполнение работ",
+    "description": "Замена пластиковых окон в учебном корпусе. Для связи test@example.org",
+    "region": "Москва",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1029,
+    "tender_number": "Q29",
+    "title": "Капитальный ремонт объекта",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2026-12-01"
+  },
+  {
+    "id": 1030,
+    "tender_number": "Q30",
+    "title": "Техническое обслуживание оборудования",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2026-12-01"
+  }
+]
