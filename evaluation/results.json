@@ -1,0 +1,1175 @@
+{
+  "summary": {
+    "baseline": {
+      "recall_at_5": 0.47,
+      "hits": 24,
+      "returned": 140,
+      "precision_returned": 0.17142857142857143,
+      "correct_empty": 0,
+      "empty_cases": 5,
+      "exact": 0,
+      "cases": 30
+    },
+    "context": {
+      "recall_at_5": 0.9566666666666667,
+      "hits": 48,
+      "returned": 61,
+      "precision_returned": 0.7868852459016393,
+      "correct_empty": 5,
+      "empty_cases": 5,
+      "exact": 18,
+      "cases": 30
+    }
+  },
+  "cases": [
+    {
+      "case_id": "Q01",
+      "expected_ids": [
+        3,
+        5,
+        28,
+        29
+      ],
+      "baseline": {
+        "ids": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "missed": [
+          5,
+          28,
+          29
+        ],
+        "extra": [
+          1,
+          4,
+          6,
+          7
+        ],
+        "hits": 1,
+        "recall_at_5": 0.25,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          3,
+          6,
+          28,
+          29
+        ],
+        "missed": [
+          5
+        ],
+        "extra": [
+          6
+        ],
+        "hits": 3,
+        "recall_at_5": 0.75,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q02",
+      "expected_ids": [
+        1,
+        7
+      ],
+      "baseline": {
+        "ids": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "missed": [],
+        "extra": [
+          3,
+          4,
+          6
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          1,
+          7
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q03",
+      "expected_ids": [
+        20,
+        23
+      ],
+      "baseline": {
+        "ids": [
+          8,
+          14,
+          20,
+          59,
+          119
+        ],
+        "missed": [
+          23
+        ],
+        "extra": [
+          8,
+          14,
+          59,
+          119
+        ],
+        "hits": 1,
+        "recall_at_5": 0.5,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          20,
+          23
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q04",
+      "expected_ids": [
+        33,
+        34
+      ],
+      "baseline": {
+        "ids": [
+          33,
+          34,
+          35,
+          36,
+          46
+        ],
+        "missed": [],
+        "extra": [
+          35,
+          36,
+          46
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          33,
+          34
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q05",
+      "expected_ids": [
+        43,
+        44
+      ],
+      "baseline": {
+        "ids": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "missed": [],
+        "extra": [
+          41,
+          42,
+          45
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          44,
+          43
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q06",
+      "expected_ids": [
+        66,
+        68
+      ],
+      "baseline": {
+        "ids": [
+          66,
+          67,
+          68,
+          69,
+          91
+        ],
+        "missed": [],
+        "extra": [
+          67,
+          69,
+          91
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          68,
+          66,
+          67
+        ],
+        "missed": [],
+        "extra": [
+          67
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q07",
+      "expected_ids": [
+        76,
+        79
+      ],
+      "baseline": {
+        "ids": [
+          36,
+          46,
+          49,
+          51,
+          61
+        ],
+        "missed": [
+          76,
+          79
+        ],
+        "extra": [
+          36,
+          46,
+          49,
+          51,
+          61
+        ],
+        "hits": 0,
+        "recall_at_5": 0.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          76,
+          79,
+          78
+        ],
+        "missed": [],
+        "extra": [
+          78
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q08",
+      "expected_ids": [
+        96,
+        98
+      ],
+      "baseline": {
+        "ids": [
+          96,
+          97,
+          100
+        ],
+        "missed": [
+          98
+        ],
+        "extra": [
+          97,
+          100
+        ],
+        "hits": 1,
+        "recall_at_5": 0.5,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          96,
+          98,
+          99,
+          101,
+          104
+        ],
+        "missed": [],
+        "extra": [
+          99,
+          101,
+          104
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q09",
+      "expected_ids": [
+        101,
+        103
+      ],
+      "baseline": {
+        "ids": [
+          72,
+          93,
+          101,
+          104
+        ],
+        "missed": [
+          103
+        ],
+        "extra": [
+          72,
+          93,
+          104
+        ],
+        "hits": 1,
+        "recall_at_5": 0.5,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          101,
+          103,
+          104
+        ],
+        "missed": [],
+        "extra": [
+          104
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q10",
+      "expected_ids": [
+        115,
+        119
+      ],
+      "baseline": {
+        "ids": [
+          10,
+          23,
+          38,
+          39,
+          40
+        ],
+        "missed": [
+          115,
+          119
+        ],
+        "extra": [
+          10,
+          23,
+          38,
+          39,
+          40
+        ],
+        "hits": 0,
+        "recall_at_5": 0.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          115,
+          119
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q11",
+      "expected_ids": [
+        11,
+        14
+      ],
+      "baseline": {
+        "ids": [
+          11,
+          27,
+          34,
+          40,
+          92
+        ],
+        "missed": [
+          14
+        ],
+        "extra": [
+          27,
+          34,
+          40,
+          92
+        ],
+        "hits": 1,
+        "recall_at_5": 0.5,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          11,
+          14
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q12",
+      "expected_ids": [
+        37,
+        40
+      ],
+      "baseline": {
+        "ids": [
+          10,
+          23,
+          38,
+          39,
+          40
+        ],
+        "missed": [
+          37
+        ],
+        "extra": [
+          10,
+          23,
+          38,
+          39
+        ],
+        "hits": 1,
+        "recall_at_5": 0.5,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          37,
+          40
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q13",
+      "expected_ids": [
+        61,
+        63
+      ],
+      "baseline": {
+        "ids": [
+          61,
+          62,
+          63,
+          64,
+          65
+        ],
+        "missed": [],
+        "extra": [
+          62,
+          64,
+          65
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          61,
+          63,
+          76
+        ],
+        "missed": [],
+        "extra": [
+          76
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q14",
+      "expected_ids": [
+        106,
+        109
+      ],
+      "baseline": {
+        "ids": [
+          67,
+          106,
+          109,
+          110
+        ],
+        "missed": [],
+        "extra": [
+          67,
+          110
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          106,
+          110,
+          109
+        ],
+        "missed": [],
+        "extra": [
+          110
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q15",
+      "expected_ids": [
+        81,
+        83
+      ],
+      "baseline": {
+        "ids": [
+          66,
+          81,
+          82,
+          83,
+          84
+        ],
+        "missed": [],
+        "extra": [
+          66,
+          82,
+          84
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          66,
+          83,
+          84,
+          81
+        ],
+        "missed": [],
+        "extra": [
+          66,
+          84
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q16",
+      "expected_ids": [
+        15,
+        16,
+        19
+      ],
+      "baseline": {
+        "ids": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "missed": [
+          15,
+          16,
+          19
+        ],
+        "extra": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "hits": 0,
+        "recall_at_5": 0.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          16,
+          19
+        ],
+        "missed": [
+          15
+        ],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 0.6666666666666666,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q17",
+      "expected_ids": [
+        46,
+        49
+      ],
+      "baseline": {
+        "ids": [
+          33,
+          34,
+          35,
+          36,
+          46
+        ],
+        "missed": [
+          49
+        ],
+        "extra": [
+          33,
+          34,
+          35,
+          36
+        ],
+        "hits": 1,
+        "recall_at_5": 0.5,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          46,
+          49
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q18",
+      "expected_ids": [
+        71,
+        72
+      ],
+      "baseline": {
+        "ids": [
+          61,
+          65,
+          71,
+          74,
+          75
+        ],
+        "missed": [
+          72
+        ],
+        "extra": [
+          61,
+          65,
+          74,
+          75
+        ],
+        "hits": 1,
+        "recall_at_5": 0.5,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          71,
+          72
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q19",
+      "expected_ids": [
+        91,
+        93
+      ],
+      "baseline": {
+        "ids": [
+          91,
+          92,
+          93,
+          95
+        ],
+        "missed": [],
+        "extra": [
+          92,
+          95
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          91,
+          93,
+          95
+        ],
+        "missed": [],
+        "extra": [
+          95
+        ],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q20",
+      "expected_ids": [
+        32,
+        51
+      ],
+      "baseline": {
+        "ids": [
+          10,
+          23,
+          38,
+          39,
+          40
+        ],
+        "missed": [
+          32,
+          51
+        ],
+        "extra": [
+          10,
+          23,
+          38,
+          39,
+          40
+        ],
+        "hits": 0,
+        "recall_at_5": 0.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          32,
+          51
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q21",
+      "expected_ids": [
+        111
+      ],
+      "baseline": {
+        "ids": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "missed": [
+          111
+        ],
+        "extra": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "hits": 0,
+        "recall_at_5": 0.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          111,
+          99
+        ],
+        "missed": [],
+        "extra": [
+          99
+        ],
+        "hits": 1,
+        "recall_at_5": 1.0,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q22",
+      "expected_ids": [
+        86
+      ],
+      "baseline": {
+        "ids": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "missed": [
+          86
+        ],
+        "extra": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "hits": 0,
+        "recall_at_5": 0.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          86
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 1,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q23",
+      "expected_ids": [
+        58,
+        59
+      ],
+      "baseline": {
+        "ids": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "missed": [
+          58,
+          59
+        ],
+        "extra": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "hits": 0,
+        "recall_at_5": 0.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          58
+        ],
+        "missed": [
+          59
+        ],
+        "extra": [],
+        "hits": 1,
+        "recall_at_5": 0.5,
+        "exact": false
+      }
+    },
+    {
+      "case_id": "Q24",
+      "expected_ids": [],
+      "baseline": {
+        "ids": [
+          33,
+          34,
+          35,
+          36,
+          46
+        ],
+        "missed": [],
+        "extra": [
+          33,
+          34,
+          35,
+          36,
+          46
+        ],
+        "hits": 0,
+        "recall_at_5": null,
+        "exact": false
+      },
+      "context": {
+        "ids": [],
+        "missed": [],
+        "extra": [],
+        "hits": 0,
+        "recall_at_5": null,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q25",
+      "expected_ids": [],
+      "baseline": {
+        "ids": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "missed": [],
+        "extra": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "hits": 0,
+        "recall_at_5": null,
+        "exact": false
+      },
+      "context": {
+        "ids": [],
+        "missed": [],
+        "extra": [],
+        "hits": 0,
+        "recall_at_5": null,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q26",
+      "expected_ids": [],
+      "baseline": {
+        "ids": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "missed": [],
+        "extra": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "hits": 0,
+        "recall_at_5": null,
+        "exact": false
+      },
+      "context": {
+        "ids": [],
+        "missed": [],
+        "extra": [],
+        "hits": 0,
+        "recall_at_5": null,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q27",
+      "expected_ids": [
+        55,
+        57
+      ],
+      "baseline": {
+        "ids": [
+          10,
+          23,
+          38,
+          39,
+          40
+        ],
+        "missed": [
+          55,
+          57
+        ],
+        "extra": [
+          10,
+          23,
+          38,
+          39,
+          40
+        ],
+        "hits": 0,
+        "recall_at_5": 0.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          55,
+          57
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q28",
+      "expected_ids": [
+        20,
+        23
+      ],
+      "baseline": {
+        "ids": [],
+        "missed": [
+          20,
+          23
+        ],
+        "extra": [],
+        "hits": 0,
+        "recall_at_5": 0.0,
+        "exact": false
+      },
+      "context": {
+        "ids": [
+          23,
+          20
+        ],
+        "missed": [],
+        "extra": [],
+        "hits": 2,
+        "recall_at_5": 1.0,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q29",
+      "expected_ids": [],
+      "baseline": {
+        "ids": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "missed": [],
+        "extra": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "hits": 0,
+        "recall_at_5": null,
+        "exact": false
+      },
+      "context": {
+        "ids": [],
+        "missed": [],
+        "extra": [],
+        "hits": 0,
+        "recall_at_5": null,
+        "exact": true
+      }
+    },
+    {
+      "case_id": "Q30",
+      "expected_ids": [],
+      "baseline": {
+        "ids": [
+          2,
+          12,
+          18,
+          21,
+          31
+        ],
+        "missed": [],
+        "extra": [
+          2,
+          12,
+          18,
+          21,
+          31
+        ],
+        "hits": 0,
+        "recall_at_5": null,
+        "exact": false
+      },
+      "context": {
+        "ids": [],
+        "missed": [],
+        "extra": [],
+        "hits": 0,
+        "recall_at_5": null,
+        "exact": true
+      }
+    }
+  ]
+}
