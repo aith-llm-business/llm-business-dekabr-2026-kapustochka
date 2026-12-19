@@ -1,0 +1,1676 @@
+[
+  {
+    "id": 1,
+    "tender_number": "H-001",
+    "title": "Капитальный ремонт лифтов в школе",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-01-01",
+    "participations": [
+      {
+        "company_id": 501,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "tender_number": "H-002",
+    "title": "Поставка кровельных материалов",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-02-02",
+    "participations": [
+      {
+        "company_id": 502,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "tender_number": "H-003",
+    "title": "Ремонт кровли образовательного учреждения",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-03-03",
+    "participations": [
+      {
+        "company_id": 503,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "tender_number": "H-004",
+    "title": "Проектирование новой кровли спорткомплекса",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-04-04",
+    "participations": [
+      {
+        "company_id": 504,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "tender_number": "H-005",
+    "title": "Восстановление крыши поликлиники",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-05-05",
+    "participations": [
+      {
+        "company_id": 505,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "tender_number": "H-006",
+    "title": "Ремонт фасада школы",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-06-06",
+    "participations": [
+      {
+        "company_id": 506,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "tender_number": "H-007",
+    "title": "Ремонт лифтового оборудования больницы",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-07-07",
+    "participations": [
+      {
+        "company_id": 507,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "tender_number": "H-008",
+    "title": "Замена напольных покрытий в школе",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-08-08",
+    "participations": [
+      {
+        "company_id": 508,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "tender_number": "H-009",
+    "title": "Техническое освидетельствование лифтов",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-09-09",
+    "participations": [
+      {
+        "company_id": 509,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "tender_number": "H-010",
+    "title": "Поставка лифтов без монтажа",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-10-10",
+    "participations": [
+      {
+        "company_id": 510,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "tender_number": "H-011",
+    "title": "Устройство бортового камня при благоустройстве дворов",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-11-11",
+    "participations": [
+      {
+        "company_id": 511,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "tender_number": "H-012",
+    "title": "Поставка бордюров для дворовых территорий",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-12-12",
+    "participations": [
+      {
+        "company_id": 512,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "tender_number": "H-013",
+    "title": "Озеленение двора с посадкой деревьев",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-01-13",
+    "participations": [
+      {
+        "company_id": 513,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "tender_number": "H-014",
+    "title": "Замена бордюров вдоль тротуаров",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-02-14",
+    "participations": [
+      {
+        "company_id": 514,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "tender_number": "H-015",
+    "title": "Укладка асфальта на проезжей части",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-03-15",
+    "participations": [
+      {
+        "company_id": 515,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "tender_number": "H-016",
+    "title": "Ремонт асфальтобетонного покрытия автодороги",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-04-16",
+    "participations": [
+      {
+        "company_id": 516,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "tender_number": "H-017",
+    "title": "Нанесение дорожной разметки",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-05-17",
+    "participations": [
+      {
+        "company_id": 517,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "tender_number": "H-018",
+    "title": "Поставка асфальтобетонной смеси",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-06-18",
+    "participations": [
+      {
+        "company_id": 518,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "tender_number": "H-019",
+    "title": "Восстановление асфальтового покрытия проезжей части",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-07-19",
+    "participations": [
+      {
+        "company_id": 519,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "tender_number": "H-020",
+    "title": "Замена оконных блоков из ПВХ в школе",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-08-20",
+    "participations": [
+      {
+        "company_id": 520,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "tender_number": "H-021",
+    "title": "Поставка окон без установки",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-09-21",
+    "participations": [
+      {
+        "company_id": 521,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "tender_number": "H-022",
+    "title": "Мытьё окон на высоте",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-10-22",
+    "participations": [
+      {
+        "company_id": 522,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "tender_number": "H-023",
+    "title": "Монтаж пластиковых окон в детском саду",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-11-23",
+    "participations": [
+      {
+        "company_id": 523,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "tender_number": "H-024",
+    "title": "Ремонт крыши школы",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-12-24",
+    "participations": []
+  },
+  {
+    "id": 25,
+    "tender_number": "H-025",
+    "title": "Ремонт кровли детского сада",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2026-12-10",
+    "participations": [
+      {
+        "company_id": 525,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "tender_number": "H-026",
+    "title": "Ремонт кровли библиотеки",
+    "description": null,
+    "region": "Москва",
+    "publish_date": null,
+    "participations": [
+      {
+        "company_id": 526,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "tender_number": "H-027",
+    "title": "Установка автоматических дверей",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-03-27",
+    "participations": [
+      {
+        "company_id": 527,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "tender_number": "H-028",
+    "title": "Ремонт объекта",
+    "description": "Восстановление покрытия кровли музея",
+    "region": "Москва",
+    "publish_date": "2025-04-01",
+    "participations": [
+      {
+        "company_id": 528,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "tender_number": "H-029",
+    "title": "Ремонт кровли спортивного зала",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-05-02",
+    "participations": [
+      {
+        "company_id": 529,
+        "is_winner": true
+      },
+      {
+        "company_id": 808,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "tender_number": "H-030",
+    "title": "Ремонт внутренних лестниц в школе",
+    "description": null,
+    "region": "Москва",
+    "publish_date": "2025-06-03",
+    "participations": [
+      {
+        "company_id": 530,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "tender_number": "H-031",
+    "title": "Поставка серверного оборудования",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-07-04",
+    "participations": [
+      {
+        "company_id": 531,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "tender_number": "H-032",
+    "title": "Техническая поддержка серверов",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-08-05",
+    "participations": [
+      {
+        "company_id": 532,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "tender_number": "H-033",
+    "title": "Монтаж системы видеонаблюдения в поликлинике",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-09-06",
+    "participations": [
+      {
+        "company_id": 533,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "tender_number": "H-034",
+    "title": "Установка камер видеонаблюдения на складе",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-10-07",
+    "participations": [
+      {
+        "company_id": 534,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "tender_number": "H-035",
+    "title": "Поставка камер видеонаблюдения",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-11-08",
+    "participations": [
+      {
+        "company_id": 535,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "tender_number": "H-036",
+    "title": "Обслуживание системы видеонаблюдения",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-12-09",
+    "participations": [
+      {
+        "company_id": 536,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "tender_number": "H-037",
+    "title": "Внедрение системы электронного документооборота",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-01-10",
+    "participations": [
+      {
+        "company_id": 537,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "tender_number": "H-038",
+    "title": "Продление лицензий на систему документооборота",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-02-11",
+    "participations": [
+      {
+        "company_id": 538,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "tender_number": "H-039",
+    "title": "Сопровождение СЭД",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-03-12",
+    "participations": [
+      {
+        "company_id": 539,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "tender_number": "H-040",
+    "title": "Установка и настройка СЭД в учреждении",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-04-13",
+    "participations": [
+      {
+        "company_id": 540,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "tender_number": "H-041",
+    "title": "Поставка картриджей для принтеров",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-05-14",
+    "participations": [
+      {
+        "company_id": 541,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "tender_number": "H-042",
+    "title": "Ремонт лазерных принтеров",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-06-15",
+    "participations": [
+      {
+        "company_id": 542,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "tender_number": "H-043",
+    "title": "Заправка картриджей для оргтехники",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-07-16",
+    "participations": [
+      {
+        "company_id": 543,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "tender_number": "H-044",
+    "title": "Восстановление и заправка лазерных картриджей",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-08-17",
+    "participations": [
+      {
+        "company_id": 544,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "tender_number": "H-045",
+    "title": "Утилизация отработанных картриджей",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-09-18",
+    "participations": [
+      {
+        "company_id": 545,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "tender_number": "H-046",
+    "title": "Обслуживание автоматической пожарной сигнализации",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-10-19",
+    "participations": [
+      {
+        "company_id": 546,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "tender_number": "H-047",
+    "title": "Проверка огнетушителей",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-11-20",
+    "participations": [
+      {
+        "company_id": 547,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "tender_number": "H-048",
+    "title": "Монтаж пожарной сигнализации",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-12-21",
+    "participations": [
+      {
+        "company_id": 548,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "tender_number": "H-049",
+    "title": "Регламентное обслуживание АПС в школе",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-01-22",
+    "participations": [
+      {
+        "company_id": 549,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "tender_number": "H-050",
+    "title": "Поставка пожарных извещателей",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-02-23",
+    "participations": [
+      {
+        "company_id": 550,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "tender_number": "H-051",
+    "title": "Сервисное обслуживание серверного оборудования",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-03-24",
+    "participations": [
+      {
+        "company_id": 551,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "tender_number": "H-052",
+    "title": "Проектирование серверной",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-04-25",
+    "participations": [
+      {
+        "company_id": 552,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "tender_number": "H-053",
+    "title": "Поставка дисков для серверов",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-05-26",
+    "participations": [
+      {
+        "company_id": 553,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "tender_number": "H-054",
+    "title": "Монтаж охранной сигнализации",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-06-27",
+    "participations": [
+      {
+        "company_id": 554,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "tender_number": "H-055",
+    "title": "Устройство структурированной кабельной сети",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-07-01",
+    "participations": [
+      {
+        "company_id": 555,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "tender_number": "H-056",
+    "title": "Поставка сетевого кабеля",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-08-02",
+    "participations": [
+      {
+        "company_id": 556,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "tender_number": "H-057",
+    "title": "Монтаж СКС административного здания",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-09-03",
+    "participations": [
+      {
+        "company_id": 557,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "tender_number": "H-058",
+    "title": "Ремонт кровли школы",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-10-04",
+    "participations": [
+      {
+        "company_id": 558,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "tender_number": "H-059",
+    "title": "Замена кровельного покрытия",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-11-05",
+    "participations": [
+      {
+        "company_id": 559,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "tender_number": "H-060",
+    "title": "Техническая поддержка системы электронного документооборота",
+    "description": null,
+    "region": "Санкт-Петербург",
+    "publish_date": "2025-12-06",
+    "participations": [
+      {
+        "company_id": 560,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "tender_number": "H-061",
+    "title": "Техническое обслуживание аппаратов ИВЛ",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-01-07",
+    "participations": [
+      {
+        "company_id": 561,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "tender_number": "H-062",
+    "title": "Поставка аппаратов искусственной вентиляции лёгких",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-02-08",
+    "participations": [
+      {
+        "company_id": 562,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "tender_number": "H-063",
+    "title": "Сервисное обслуживание аппаратов искусственной вентиляции лёгких",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-03-09",
+    "participations": [
+      {
+        "company_id": 563,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "tender_number": "H-064",
+    "title": "Ремонт вентиляции помещений больницы",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-04-10",
+    "participations": [
+      {
+        "company_id": 564,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "tender_number": "H-065",
+    "title": "Поставка контуров для аппаратов ИВЛ",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-05-11",
+    "participations": [
+      {
+        "company_id": 565,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "tender_number": "H-066",
+    "title": "Уборка помещений стационара",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-06-12",
+    "participations": [
+      {
+        "company_id": 566,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "tender_number": "H-067",
+    "title": "Уборка прилегающей территории больницы",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-07-13",
+    "participations": [
+      {
+        "company_id": 567,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "tender_number": "H-068",
+    "title": "Ежедневная уборка внутренних помещений клиники",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-08-14",
+    "participations": [
+      {
+        "company_id": 568,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "tender_number": "H-069",
+    "title": "Поставка инвентаря для уборки помещений",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-09-15",
+    "participations": [
+      {
+        "company_id": 569,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "tender_number": "H-070",
+    "title": "Поставка дезинфицирующих средств",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-10-16",
+    "participations": [
+      {
+        "company_id": 570,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "tender_number": "H-071",
+    "title": "Вывоз медицинских отходов класса Б",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-11-17",
+    "participations": [
+      {
+        "company_id": 571,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "tender_number": "H-072",
+    "title": "Транспортировка медотходов класса Б",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-12-18",
+    "participations": [
+      {
+        "company_id": 572,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "tender_number": "H-073",
+    "title": "Вывоз твёрдых коммунальных отходов",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-01-19",
+    "participations": [
+      {
+        "company_id": 573,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "tender_number": "H-074",
+    "title": "Поставка контейнеров для медицинских отходов",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-02-20",
+    "participations": [
+      {
+        "company_id": 574,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "tender_number": "H-075",
+    "title": "Вывоз медицинских отходов класса А",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-03-21",
+    "participations": [
+      {
+        "company_id": 575,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "tender_number": "H-076",
+    "title": "Обслуживание аппарата МРТ",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-04-22",
+    "participations": [
+      {
+        "company_id": 576,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "tender_number": "H-077",
+    "title": "Поставка магнитно-резонансного томографа",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-05-23",
+    "participations": [
+      {
+        "company_id": 577,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "tender_number": "H-078",
+    "title": "Обслуживание компьютерного томографа",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-06-24",
+    "participations": [
+      {
+        "company_id": 578,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "tender_number": "H-079",
+    "title": "Техническое обслуживание магнитно-резонансного томографа",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-07-25",
+    "participations": [
+      {
+        "company_id": 579,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "tender_number": "H-080",
+    "title": "Проведение МРТ пациентам больницы",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-08-26",
+    "participations": [
+      {
+        "company_id": 580,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "tender_number": "H-081",
+    "title": "Стирка больничного белья",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-09-27",
+    "participations": [
+      {
+        "company_id": 581,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "tender_number": "H-082",
+    "title": "Поставка постельного белья в стационар",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-10-01",
+    "participations": [
+      {
+        "company_id": 582,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "tender_number": "H-083",
+    "title": "Услуги прачечной для медицинского учреждения",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-11-02",
+    "participations": [
+      {
+        "company_id": 583,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "tender_number": "H-084",
+    "title": "Доставка чистого белья без стирки",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-12-03",
+    "participations": [
+      {
+        "company_id": 584,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "tender_number": "H-085",
+    "title": "Ремонт стиральных машин",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-01-04",
+    "participations": [
+      {
+        "company_id": 585,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "tender_number": "H-086",
+    "title": "Ремонт лифтов поликлиники",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-02-05",
+    "participations": [
+      {
+        "company_id": 586,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "tender_number": "H-087",
+    "title": "Техническое обслуживание аппаратов ИВЛ в клинике",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-03-06",
+    "participations": [
+      {
+        "company_id": 587,
+        "is_winner": false
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "tender_number": "H-088",
+    "title": "Стерилизация медицинских инструментов",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-04-07",
+    "participations": [
+      {
+        "company_id": 588,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "tender_number": "H-089",
+    "title": "Поставка медицинских инструментов",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-05-08",
+    "participations": [
+      {
+        "company_id": 589,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "tender_number": "H-090",
+    "title": "Поставка серверов",
+    "description": null,
+    "region": "Республика Татарстан",
+    "publish_date": "2025-06-09",
+    "participations": [
+      {
+        "company_id": 590,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "tender_number": "H-091",
+    "title": "Механизированная уборка снега с дорог",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-07-10",
+    "participations": [
+      {
+        "company_id": 591,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "tender_number": "H-092",
+    "title": "Вывоз снега с улиц",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-08-11",
+    "participations": [
+      {
+        "company_id": 592,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "tender_number": "H-093",
+    "title": "Механизированная очистка автомобильных дорог от снега",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-09-12",
+    "participations": [
+      {
+        "company_id": 593,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "tender_number": "H-094",
+    "title": "Поставка снегоуборочной техники",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-10-13",
+    "participations": [
+      {
+        "company_id": 594,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "tender_number": "H-095",
+    "title": "Чистка крыш от снега",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-11-14",
+    "participations": [
+      {
+        "company_id": 595,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "tender_number": "H-096",
+    "title": "Организация горячего питания школьников",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-12-15",
+    "participations": [
+      {
+        "company_id": 596,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "tender_number": "H-097",
+    "title": "Поставка продуктов питания в школу",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-01-16",
+    "participations": [
+      {
+        "company_id": 597,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "tender_number": "H-098",
+    "title": "Оказание услуг по питанию учащихся школ",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-02-17",
+    "participations": [
+      {
+        "company_id": 598,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "tender_number": "H-099",
+    "title": "Ремонт школьной столовой",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-03-18",
+    "participations": [
+      {
+        "company_id": 599,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "tender_number": "H-100",
+    "title": "Организация питания пациентов стационара",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-04-19",
+    "participations": [
+      {
+        "company_id": 600,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "tender_number": "H-101",
+    "title": "Автобусная перевозка школьников",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-05-20",
+    "participations": [
+      {
+        "company_id": 601,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "tender_number": "H-102",
+    "title": "Аренда автобуса без водителя",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-06-21",
+    "participations": [
+      {
+        "company_id": 602,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "tender_number": "H-103",
+    "title": "Доставка учащихся до школы автобусами",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-07-22",
+    "participations": [
+      {
+        "company_id": 603,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "tender_number": "H-104",
+    "title": "Перевозка школьной мебели",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-08-23",
+    "participations": [
+      {
+        "company_id": 604,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "tender_number": "H-105",
+    "title": "Поставка школьного автобуса",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-09-24",
+    "participations": [
+      {
+        "company_id": 605,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "tender_number": "H-106",
+    "title": "Покос травы на газонах",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-10-25",
+    "participations": [
+      {
+        "company_id": 606,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "tender_number": "H-107",
+    "title": "Поставка газонокосилок",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-11-26",
+    "participations": [
+      {
+        "company_id": 607,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "tender_number": "H-108",
+    "title": "Обрезка деревьев",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-12-27",
+    "participations": [
+      {
+        "company_id": 608,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "tender_number": "H-109",
+    "title": "Стрижка газонов в сквере",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-01-01",
+    "participations": [
+      {
+        "company_id": 609,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "tender_number": "H-110",
+    "title": "Посев газонной травы",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-02-02",
+    "participations": [
+      {
+        "company_id": 610,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "tender_number": "H-111",
+    "title": "Ремонт кровли школьного здания",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-03-03",
+    "participations": [
+      {
+        "company_id": 611,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "tender_number": "H-112",
+    "title": "Установка камер видеонаблюдения",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-04-04",
+    "participations": [
+      {
+        "company_id": 612,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "tender_number": "H-113",
+    "title": "Ремонт лифтового оборудования",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-05-05",
+    "participations": [
+      {
+        "company_id": 613,
+        "is_winner": false
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "tender_number": "H-114",
+    "title": "Ремонт лифтов",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-06-06",
+    "participations": []
+  },
+  {
+    "id": 115,
+    "tender_number": "H-115",
+    "title": "Монтаж системы отопления",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-07-07",
+    "participations": [
+      {
+        "company_id": 615,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "tender_number": "H-116",
+    "title": "Поставка тепловых радиаторов",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-08-08",
+    "participations": [
+      {
+        "company_id": 616,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "tender_number": "H-117",
+    "title": "Техническое обслуживание котельной",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-09-09",
+    "participations": [
+      {
+        "company_id": 617,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "tender_number": "H-118",
+    "title": "Проверка систем отопления",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-10-10",
+    "participations": [
+      {
+        "company_id": 618,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "tender_number": "H-119",
+    "title": "Замена системы отопления здания с монтажом радиаторов",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2025-11-11",
+    "participations": [
+      {
+        "company_id": 619,
+        "is_winner": true
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "tender_number": "H-120",
+    "title": "Монтаж системы отопления в лицее",
+    "description": null,
+    "region": "Московская область",
+    "publish_date": "2026-12-01",
+    "participations": [
+      {
+        "company_id": 620,
+        "is_winner": true
+      }
+    ]
+  }
+]
