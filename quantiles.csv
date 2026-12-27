@@ -1,0 +1,13 @@
+﻿model,metric,n,missing,p50,p90,p95
+amazon/nova-lite-v1,seconds,30,0,3.269290,4.1700664,4.4153391
+amazon/nova-lite-v1,input,30,0,464.5,505.4,510.1
+amazon/nova-lite-v1,output,30,0,66.0,94.2,97.1
+amazon/nova-lite-v1,total,30,0,534.0,596.3,599.0
+amazon/nova-micro-v1,seconds,30,0,3.1580175,4.0208439,4.22508365
+amazon/nova-micro-v1,input,30,0,464.5,505.4,510.1
+amazon/nova-micro-v1,output,30,0,96.5,118.3,129.8
+amazon/nova-micro-v1,total,30,0,572.0,609.4,613.55
+openai/gpt-oss-20b,seconds,30,0,3.1232745,4.7231958,5.4614394
+openai/gpt-oss-20b,input,30,0,382.5,406.2,418.65
+openai/gpt-oss-20b,output,30,0,409.5,544.6,637.4
+openai/gpt-oss-20b,total,30,0,793.0,941.6,1024.3
