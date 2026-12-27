@@ -1,0 +1,76 @@
+﻿run_id,case_id,requested_model,attempt,provider,model,seconds,status,http_status,id,input,output,cached,cost_usd
+8fb5cfd0d06d41c492e7378d2780dc7f,Q01,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,5.225699,ok,,gen-1798388015-nOkWvXMWxvsDwZ28by0q,509,87,0,0.00005142
+078cb8a253e74265878133593fcfc195,Q01,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,5.381478,ok,,gen-1798388015-Wx28pYGXJAt097MdUIe1,509,92,0,0.000030695
+de593d0451044e21b6d15156494e236a,Q01,openai/gpt-oss-20b,1,CoreWeave,openai/gpt-oss-20b,5.652842,ok,,gen-1798388015-3v54KoTHOK0v21YxAYwy,417,428,64,0.00006815
+e4363adc92dc4f44b0b99c8ace698df5,Q02,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.210836,ok,,gen-1798388019-M5B9GnRRZu2q1RcrLKtp,456,52,0,0.00003984
+fd10d15f0f8e41e98d340e42eb6c1a19,Q02,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.132249,ok,,gen-1798388019-Pf0Eh35V4qUjCt78weCO,456,18,0,0.00001848
+e2c9f91c1ce147259d014ce03581eeb0,Q02,openai/gpt-oss-20b,1,Amazon Bedrock,openai/gpt-oss-20b,3.174463,ok,,gen-1798388019-2AZG7GCzeuKlYk7jNLl7,379,263,0,0.00010543
+4cbd5dc7ee884addab1f18cfbdb94fd5,Q03,openai/gpt-oss-20b,1,Groq,openai/gpt-oss-20b,3.500428,ok,,gen-1798388022-OMdfnPFMwvcVakE2hp8Z,380,301,0,0.00017296
+942096bcffdb4118a7c657cebed37550,Q03,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.8995,ok,,gen-1798388022-m4JraXEEfN26G4ybm1Me,456,59,0,0.00004152
+f7e149a8ac694a69916b428771ea7e21,Q03,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.910787,ok,,gen-1798388022-f4aJqeIis3YM7IT6NgNq,456,118,0,0.00003248
+ddfa20c70a514b3d8a6f84ff8bffa3bf,Q04,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,4.308675,ok,,gen-1798388027-2stTstY8gl2FtisErJTK,469,66,0,0.000025655
+f132c91fb04741198853029e49de3103,Q04,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,4.49891,ok,,gen-1798388027-k4GgF7JsyEKQlm3wVQI2,469,58,0,0.00004206
+7268304dafaa45d189f641f7f1e10f49,Q04,openai/gpt-oss-20b,1,CoreWeave,openai/gpt-oss-20b,5.742025,ok,,gen-1798388027-ceKoMPVeZFsw5P1l0ZLC,388,622,64,0.0000925
+ca0749fbd2c7474d9532e6b2a0132fac,Q05,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.384654,ok,,gen-1798388030-Nx0dGhdYjYFB55FoXZWu,462,117,0,0.00003255
+c3771d537c0a4b39a9ed13bb816997eb,Q05,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.535311,ok,,gen-1798388030-3TJNdPdDlU8LkY6RDsal,462,74,0,0.00004548
+885f8895b75c4cbab03f08cdd75468f5,Q05,openai/gpt-oss-20b,1,Amazon Bedrock,openai/gpt-oss-20b,2.565475,ok,,gen-1798388030-GWYjl3WadbXMdplt6mx4,385,423,0,0.00015385
+346227fc22c94cacb1180bf05ff951a0,Q06,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,2.898847,ok,,gen-1798388033-8kVV6x2bqmVLqQF7bFT3,489,118,0,0.000033635
+c0061a06199645a5a3000f413da560c0,Q06,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,2.889375,ok,,gen-1798388033-qCK7msgZcOvqQAPNrLUJ,489,107,0,0.00005502
+17e184bd0797460fabbee218164f6973,Q06,openai/gpt-oss-20b,1,CoreWeave,openai/gpt-oss-20b,3.763114,ok,,gen-1798388033-wvrjRxUpKfAdCaz9ZUij,398,536,64,0.00008162
+d0e9cc8432184f989b400b22abb7c231,Q07,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.306428,ok,,gen-1798388037-uc7e6BrOry2yvIZqQrUh,493,88,0,0.0000507
+1ce00f8bcb304a81999a2a78cd58cd79,Q07,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.757295,ok,,gen-1798388037-c6hmkIkAcAGaEEkRkDy0,493,100,0,0.000031255
+666896ac292c4280ac1402838693a7ed,Q07,openai/gpt-oss-20b,1,CoreWeave,openai/gpt-oss-20b,2.83479,ok,,gen-1798388037-JxkW361VcRIZjRAvbByA,405,436,64,0.00006883
+6e67d769d9b3492f9c1f79057931c525,Q08,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.320213,ok,,gen-1798388040-8qxcMK8squyY6bue61ld,533,84,0,0.00005214
+a8f23491a84d48c8ae3f7f855e5e2a2d,Q08,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.065971,ok,,gen-1798388040-QXN6y9JV7DTYeY4hKlC2,533,93,0,0.000031675
+06c0ed7e1beb4c10a9e55d68c7c01076,Q08,openai/gpt-oss-20b,1,Amazon Bedrock,openai/gpt-oss-20b,3.127333,ok,,gen-1798388040-MURZKgjdpskfmOBDguxl,430,405,0,0.0001516
+eac001d7cd494986a49bfe49b417384a,Q09,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.362496,ok,,gen-1798388043-2c0Cjx6REHEznKXCadxT,479,103,0,0.000031185
+da92cfb07b6445e88ba5ddedacbbdfe1,Q09,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.601391,ok,,gen-1798388043-osn9S8RxklkB3lenamJ7,479,93,0,0.00005106
+e099ac69ee7e4f068a56dfeec3deabea,Q09,openai/gpt-oss-20b,1,CoreWeave,openai/gpt-oss-20b,3.555872,ok,,gen-1798388043-ASFOZ12N6U65fXb7Pvdc,394,339,288,0.00005589
+202ebc41eba04b0f9bcf423c2aee19ce,Q10,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.062811,ok,,gen-1798388047-P6HFEIrbMH0AQBC6ehaG,457,102,0,0.000030275
+9f3172a0d9d14ce99f6c555ccaf7674b,Q10,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,2.866903,ok,,gen-1798388047-C4tWbRQji5RpeAQqM70M,457,93,0,0.00004974
+ba7fe92f847a4f328723ebd51d70e3a4,Q10,openai/gpt-oss-20b,1,Amazon Bedrock,openai/gpt-oss-20b,2.772758,ok,,gen-1798388046-7VTvXmGkGJAx4DoKQw29,372,414,0,0.00015024
+bf7ec645adf84a9488aff519558af3a5,Q11,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.158944,ok,,gen-1798388050-0cu0VoqOFmYIFJRVPCJp,471,110,0,0.000031885
+bc1c094f5f4d4292bb8fe3cb51be676e,Q11,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.331555,ok,,gen-1798388050-jiDIUtB1AbevuFoK4Tqb,471,61,0,0.0000429
+19f7aadf89a14b66bbbbc18ffeeef086,Q11,openai/gpt-oss-20b,1,CoreWeave,openai/gpt-oss-20b,3.698761,ok,,gen-1798388050-9lVGv2bRcTcZTo2Jy5xF,389,432,64,0.00006783
+02b0ced154484a34bc2061dfca8ff78f,Q12,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.260467,ok,,gen-1798388053-SKmKdJJe2x9x7QxML9f2,469,101,0,0.000030555
+022dd2f4afdb46c285c54850a8901478,Q12,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.350557,ok,,gen-1798388053-uVj2zcCLnUIi4w9I5AoH,469,87,0,0.00004902
+acefb161849a416bb0a79cc5688cbdb1,Q12,openai/gpt-oss-20b,1,CoreWeave,openai/gpt-oss-20b,4.102194,ok,,gen-1798388053-3dK52WwYvZBVXcW0KDIh,386,650,288,0.00009608
+17bd08335d0e426c856f665fc9b5d2e5,Q13,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,2.882684,ok,,gen-1798388056-wubDVUcrsTfhepyGiu6l,505,79,0,0.000028735
+b97c7c0cfa7245fca3422a01bd0fc5a5,Q13,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,2.804749,ok,,gen-1798388056-3YbSCT8yRQgVpmn1OMXV,505,94,0,0.00005286
+466e51457b9f439da1aa7d659ad791df,Q13,openai/gpt-oss-20b,1,Amazon Bedrock,openai/gpt-oss-20b,2.115751,ok,,gen-1798388056-FjZ9GfeBUK98llVQwf2W,397,798,0,0.00026719
+1d3caa5bcb7d4c5399fcbe7739744d98,Q14,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.751044,ok,,gen-1798388060-LgtffnsWaGig2fRm3Rij,482,62,0,0.0000438
+630e1ed19f4740c0b76147561d8aaa9c,Q14,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.989212,ok,,gen-1798388060-xphkDnX7KGP4pqfnm6gX,482,115,0,0.00003297
+dd5cdbe0c8ff43d784eb5f6dbbdde91e,Q14,openai/gpt-oss-20b,1,Groq,openai/gpt-oss-20b,3.107457,ok,,gen-1798388060-UWS2Uzc6SPmTlnuRPvjM,397,403,0,0.00021257
+db7df03653a74665bbd75546ae42a0f8,Q15,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.193793,ok,,gen-1798388063-K5IeN0TYubpBGhEPQ3as,511,102,0,0.000032165
+c02283e51d8d4a699460442bc7317421,Q15,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.31506,ok,,gen-1798388063-cUdIusvB1gQozuVwBRe7,511,88,0,0.00005178
+ac88913201b749cd88da2e66fc71e4d6,Q15,openai/gpt-oss-20b,1,Amazon Bedrock,openai/gpt-oss-20b,4.666927,ok,,gen-1798388063-vVOSFfDIQybzTPeT9fKE,420,449,0,0.00019075
+46f2692449c0459f97b500fdc4849b52,Q16,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.270227,ok,,gen-1798388066-b3nM4ggIabWeZcQVznK3,471,143,0,0.000036505
+a8826c3478454180a881656e01473bd3,Q16,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.212326,ok,,gen-1798388066-JL6hbn5HzQacdMgj2vFO,471,89,0,0.00004962
+a1e721c88b654ec9a3073f306d73949e,Q16,openai/gpt-oss-20b,1,CoreWeave,openai/gpt-oss-20b,2.628433,ok,,gen-1798388066-LtcIW7LwChxBfQH7IoLY,390,504,64,0.00007722
+46fc68804108447dae5d1d75cea1cb12,Q17,openai/gpt-oss-20b,1,Amazon Bedrock,openai/gpt-oss-20b,3.015285,ok,,gen-1798388070-iN2vjZeXHkpKVKM3u5xW,376,199,0,0.00008602
+0c38f390c68e4bf48da0fa8b60d3d74f,Q17,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,4.008742,ok,,gen-1798388070-yQ4XSRAIgngx0nyGimOK,472,137,0,0.0000357
+36acce67386e4c9dbfbb73cce9ad4276,Q17,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,4.293585,ok,,gen-1798388070-TnAZlcHQwBdy2MDpLWrZ,472,98,0,0.00005184
+1798fc6a142e4dd9b0b767507310ffab,Q18,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.255791,ok,,gen-1798388074-gEArrlZC5z1YZf9Ea3nW,460,104,0,0.00003066
+fd73197d21c34d6e8aaaf2b0c6b74c96,Q18,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,2.979123,ok,,gen-1798388074-Ti35Gz9DU6hp5M48Suhv,460,56,0,0.00004104
+6d5ae0d13e6f4717b66f05eabcc3f7d1,Q18,openai/gpt-oss-20b,1,Groq,openai/gpt-oss-20b,3.473087,ok,,gen-1798388074-JyPE0T2urQweMOffPdLB,375,380,0,0.00020055
+008cdc63a8654723a08b2dbaee3e33ab,Q19,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,2.749649,ok,,gen-1798388077-lw6Ryz2pAznxV6DRVFJS,488,90,0,0.00005088
+b3d8e16ad0644b138a55f2e3772e7fbf,Q19,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,2.822632,ok,,gen-1798388077-dYfnuchcXdJ4ySH8ifOd,488,113,0,0.0000329
+9fa7a5eac15b40e8a402295549807692,Q19,openai/gpt-oss-20b,1,Groq,openai/gpt-oss-20b,2.781334,ok,,gen-1798388077-hNrSMJLCECRM8paCvTRU,401,424,0,0.00022081
+2792efaf3a1c43fe96986ccfbf82c8db,Q20,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,4.056494,ok,,gen-1798388081-8jo9Zsg9FOwN8PfaJW7B,462,121,0,0.00003311
+4ba5fee31ce149948a92b4ad5ceaabf6,Q20,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,4.143443,ok,,gen-1798388081-9CWgpMmnHwt1e3lfDjYK,462,96,0,0.00005076
+a502380fa9e3417bb5cc72da30674d54,Q20,openai/gpt-oss-20b,1,Groq,openai/gpt-oss-20b,4.166502,ok,,gen-1798388081-RSyK9FA8XFpHBO8t0OwP,373,493,0,0.00024089
+e60fb7c811c0475bb83abdace976bddb,Q21,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.139905,ok,,gen-1798388084-4GS6YQmo1ImSXl78dLul,449,71,0,0.000025655
+9770a6469d4f43739a68cf5ddb3d941e,Q21,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.349878,ok,,gen-1798388084-CZkW9vbxsUIVZu7lBobL,449,69,0,0.0000435
+61f2e702740947a883b61091e70849be,Q21,openai/gpt-oss-20b,1,Amazon Bedrock,openai/gpt-oss-20b,3.407909,ok,,gen-1798388084-AAzoA5u2fgxt0yhNci4s,370,379,0,0.0001396
+5e898b94d8c2471084c3b1610f4ab078,Q22,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.126849,ok,,gen-1798388087-ZCNOgOzpiiK6HuBSlkMY,425,62,0,0.000023555
+79d77592d35b47f9a9bc38edf8a75267,Q22,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,2.905395,ok,,gen-1798388087-tLz78m0P2iMmuSPpLTtB,425,56,0,0.00003894
+9ad3eeeedf844163a5d57606e74a12fd,Q22,openai/gpt-oss-20b,1,Amazon Bedrock,openai/gpt-oss-20b,5.172381,ok,,gen-1798388087-48cFWPE6maNSavha0P8g,355,368,0,0.00013525
+cd54738758c14dab81c8370f861d44e2,Q23,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.669996,ok,,gen-1798388090-MeGsXK9QYzqEgp7w2Rdp,422,58,0,0.00002289
+6d604437b34e4f62b776d2403ae82e71,Q23,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.715371,ok,,gen-1798388090-lO7U9zDDWORBG6BkSxq1,422,57,0,0.000039
+4d381fd3279a4fc2963cf77763909972,Q23,openai/gpt-oss-20b,1,CoreWeave,openai/gpt-oss-20b,2.043251,ok,,gen-1798388090-MHuCoVpu8qa8SV7XHzgB,353,427,288,0.0000661
+0f06fe5005d840fcb9f8ae531ad99fc5,Q27,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,2.960234,ok,,gen-1798388094-NCHS9LwQfdCgbiRvaUMW,455,64,0,0.000024885
+44b2ece0f8f442628590871c2ea4ae3b,Q27,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,2.882779,ok,,gen-1798388094-RhhFHBI5EdzZWcS4XxcB,455,63,0,0.00004242
+cd955cf64b37493fbc6114b68edfe71a,Q27,openai/gpt-oss-20b,1,Groq,openai/gpt-oss-20b,2.152984,ok,,gen-1798388094-DkPkRBDAUKd4GoH7rnl2,372,352,0,0.00018996
+243486f118ad4a7b8e4cb20179c4ad40,Q28,amazon/nova-micro-v1,1,Amazon Bedrock,amazon/nova-micro-v1,3.122036,ok,,gen-1798388097-SO9eUDWbaunSHFTH6bym,467,72,0,0.000026425
+39c7c404a4a0449d9d2c3876184c3410,Q28,amazon/nova-lite-v1,1,Amazon Bedrock,amazon/nova-lite-v1,3.189332,ok,,gen-1798388097-i52phRmok5shhuXd3YXn,467,58,0,0.00004194
+73f6ea21da9a4c3b8e18b7e2a882f4bd,Q28,openai/gpt-oss-20b,1,CoreWeave,openai/gpt-oss-20b,4.43,ok,,gen-1798388097-7qM3wKnYFhmOQ9dz1Wls,386,453,288,0.00007047
